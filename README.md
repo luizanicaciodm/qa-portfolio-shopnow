@@ -1,4 +1,4 @@
-# QA Portfolio — ShopNow E-commerce
+# QA Portfolio: ShopNow E-commerce
 
 Este repositório centraliza todos os projetos de QA desenvolvidos para o sistema fictício ShopNow, simulando o ciclo completo de testes de um e-commerce real.
 
